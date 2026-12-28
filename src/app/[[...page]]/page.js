@@ -3,7 +3,8 @@ import BlogCards from '@/sections/BlogCards';
 import { getBlogPosts } from '@/lib/blogPosts';
 import { notFound } from 'next/navigation';
 
-export default async function Home({ params }) {
+export default async function Home(props) {
+    const params = await props.params;
     const page = !params?.page ? 1 : +params.page[0];
     if (params.page?.length > 1 || !page) {
         return notFound();

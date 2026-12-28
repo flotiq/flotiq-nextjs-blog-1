@@ -19,7 +19,7 @@ export default function NotFound() {
             <div className="flex flex-col h-screen justify-center items-center">
                 <FlotiqHeader
                     alignment="center"
-                    additionalClasses={['my-20', '!py-20']}
+                    additionalClasses={['my-20', 'py-20!']}
                 >
                     Page not found, sorry
                 </FlotiqHeader>
