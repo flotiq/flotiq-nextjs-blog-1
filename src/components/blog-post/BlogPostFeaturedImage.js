@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { getMediaUrl } from '../../lib/flotiqImage';
 
 const BlogPostFeaturedImage = ({ headerImage, title }) => (
-    <div className="pt-12 bg-gradient-to-r from-primary to-secondary rounded-xl leading-[0]">
+    <div className="pt-12 bg-linear-to-r from-primary to-secondary rounded-xl leading-0">
         <Image
             priority
             alt={title}

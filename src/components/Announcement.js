@@ -11,7 +11,7 @@ const Announcement = ({ content }) => (
                 </h2>
             }
             additionalClasses={[
-                'bg-gradient-to-r',
+                'bg-linear-to-r',
                 'from-primary',
                 'to-secondary',
             ]}

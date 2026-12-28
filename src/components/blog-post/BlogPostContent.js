@@ -29,7 +29,7 @@ const BlogPostContent = ({ title, blocks }) => (
                 variant: 'dark',
                 additionalClasses: ['px-12 md:px-28 py-4'],
                 captionAdditionalClasses: [
-                    'bg-primary rounded px-8 py-1.5 opacity-100',
+                    'bg-primary rounded-sm px-8 py-1.5 opacity-100',
                 ],
             }}
             paragraphProps={{ additionalClasses: ['font-light'] }}
