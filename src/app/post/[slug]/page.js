@@ -20,12 +20,14 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-    const postBySlug = await getBlogPostBySlug(params.slug);
+    const { slug } = await params;
+    const postBySlug = await getBlogPostBySlug(slug);
     return { title: postBySlug.title, description: postBySlug.excerpt };
 }
 
 export default async function PostPage({ params }) {
-    const postBySlug = await getBlogPostBySlug(params.slug);
+    const { slug } = await params;
+    const postBySlug = await getBlogPostBySlug(slug);
     const createdAt = postBySlug.internal.createdAt;
     const previousPost = await getPreviousBlogPost(createdAt || null);
     const nextPost = await getNextBlogPost(createdAt || null);
