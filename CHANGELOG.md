@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## v1.1.1
+
+### Changed
+
+- Dependabot updates: cross-spawn 7.1.2, ws 8.23.2, semver 6.3.2 #26360
+
 ## v1.1.0
 
 ### Changed
