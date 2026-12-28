@@ -42,7 +42,7 @@ const CustomCard = ({ title, excerpt, date, readingTime, image, slug }) => (
                 </div>
             </Card.Body>
             {image && (
-                <div className="lg:basis-3/5 order-1 lg:order-2 w-full block leading-[0]">
+                <div className="lg:basis-3/5 order-1 lg:order-2 w-full block leading-0">
                     <Image
                         alt={title}
                         src={image && getMediaUrl(image, 875, 480)}
